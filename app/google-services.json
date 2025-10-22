@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70738420363",
+    "project_id": "clinixpert-a5a69",
+    "storage_bucket": "clinixpert-a5a69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70738420363:android:28206dc15597a0b2c32a8e",
+        "android_client_info": {
+          "package_name": "com.proyecto.clinixpert"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcxxmnFMmFA3SQiYvt-wgVrKG2tmuUXsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,223 @@
+<resources>
+    <string name="app_name">CliniXpert</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hola fragmento en blanco</string>
+
+    <string name="reminder_text">%1$s: %2$s pastilla(s)</string>
+    <string name="pill_time_reminders_format">%1$s a las %2$s</string>
+    <string name="it_is_time_to_take">Es hora de tomar %1$s pastilla(s)!</string>
+    <string name="dropdown_label">Nombre de la enfermedad:</string>
+    <string name="disease_name">Nombre de la enfermedad</string>
+    <string name="specialization">Especialización</string>
+    <string name="mailTo">mailto:rojasgiampiere770@gmail.com?Subject=Comentarios%20CliniXpert&amp;Body=Tu%20opinión%20es%20importante%20para%20nosotros%21</string>
+    <string name="situation">Situación</string>
+    <string name="cardiologist">Cardiólogo</string>
+    <string name="dentist">Dentista</string>
+    <string name="ent_specialist">Especialista en ORL</string>
+    <string name="obstetrician_gynaecologist">Obstetra/Ginecólogo</string>
+    <string name="orthopaedic_surgeon">Cirujano ortopédico</string>
+    <string name="psychiatrists">Psiquiatras</string>
+    <string name="radiologist">Radiólogo</string>
+    <string name="pulmonologist">Neumólogo</string>
+    <string name="neurologist">Neurólogo</string>
+    <string name="allergists">Alergólogos</string>
+    <string name="gastroenterologists">Gastroenterólogos</string>
+    <string name="doctors">Doctores</string>
+    <string name="category">Categoría</string>
+
+    <string-array name="all_specialists">
+        <item>Todos</item>
+        <item>Cardiólogo</item>
+        <item>Dentista</item>
+        <item>Especialista en ORL</item>
+        <item>Obstetra/Ginecólogo</item>
+        <item>Cirujano ortopédico</item>
+        <item>Psiquiatras</item>
+        <item>Radiólogo</item>
+        <item>Neumólogo</item>
+        <item>Neurólogo</item>
+        <item>Alergólogos</item>
+        <item>Cirujano ortopédico</item>
+        <item>Gastroenterólogos</item>
+    </string-array>
+
+    <string-array name="dropdown_items">
+        <item>Fiebre</item>
+        <item>Resfriado</item>
+        <item>Diarrea</item>
+        <item>Alergias</item>
+        <item>Dolores de estómago</item>
+    </string-array>
+    <string name="title_activity_summary">ActividadResumen</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Primer Fragmento</string>
+    <string name="second_fragment_label">Segundo Fragmento</string>
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+    <string name="press_once_again_to_exit">Presiona otra vez para salir</string>
+
+    <!-- Strings used for the Disease Names -->
+    <string name="disease_not_sure">No estoy seguro</string>
+
+    <!-- Cardiovascular diseases -->
+    <string name="disease_high_blood_pressure">Presión arterial alta</string>
+    <string name="disease_high_cholesterol">Colesterol alto</string>
+    <string name="disease_angina">Angina (dolor de pecho)</string>
+    <string name="disease_heart_rhythm_disorders">Trastornos del ritmo cardíaco</string>
+    <string name="disease_atrial_fibrillation">Fibrilación auricular</string>
+
+    <!-- Dental diseases -->
+    <string name="disease_tooth_decay">Caries dental</string>
+    <string name="disease_gum_disease">Enfermedad de las encías</string>
+    <string name="disease_cracked_teeth">Dientes rotos o agrietados</string>
+    <string name="disease_root_infection">Infección de la raíz</string>
+    <string name="disease_tooth_loss">Pérdida de dientes</string>
+
+    <!-- Ear, nose, and throat diseases -->
+    <string name="disease_hearing_problems">Problemas de audición</string>
+    <string name="disease_allergies">Alergias</string>
+    <string name="disease_nasal_congestion">Congestión nasal</string>
+    <string name="disease_tonsil_infections">Infecciones de amígdalas</string>
+    <string name="disease_enlarged_tonsils">Amígdalas agrandadas</string>
+
+    <!-- Women's health-related diseases -->
+    <string name="disease_pregnancy_bleeding">Sangrado durante el embarazo</string>
+    <string name="disease_female_infertility">Infertilidad femenina</string>
+
+    <string name="disease_bipolar_disorder">Trastorno bipolar</string>
+    <string name="disease_depression">Depresión</string>
+    <string name="disease_eating_disorder">Trastorno alimenticio</string>
+    <string name="disease_mood_disorders">Trastornos del estado de ánimo</string>
+    <string name="disease_panic_disorder">Trastorno de pánico</string>
+    <string name="disease_sleep_disorders">Trastornos del sueño</string>
+
+    <string name="disease_heart_disease_pregnancy">Enfermedad cardíaca en el embarazo</string>
+    <string name="disease_menopause">Menopausia</string>
+    <string name="disease_menstrual_cramps">Cólicos menstruales</string>
+    <string name="disease_miscarriage">Aborto espontáneo</string>
+    <string name="disease_ovarian_cysts">Quistes ováricos</string>
+    <string name="disease_vaginal_bleeding">Sangrado vaginal</string>
+
+    <string name="disease_bone_fractures">Fracturas óseas</string>
+    <string name="disease_muscle_strains">Distensiones musculares</string>
+    <string name="disease_joint_back_pain">Dolor articular o de espalda</string>
+    <string name="disease_injuries_tendons_ligaments">Lesiones en tendones o ligamentos</string>
+    <string name="disease_limb_abnormalities">Anomalías en las extremidades</string>
+    <string name="disease_bone_cancer">Cáncer de hueso</string>
+
+    <string name="disease_alcohol_use_disorder">Trastorno por consumo de alcohol</string>
+    <string name="disease_alzheimers">Enfermedad de Alzheimer</string>
+    <string name="disease_anxiety_disorders">Trastornos de ansiedad</string>
+
+    <string name="disease_brain_tumor">Tumor cerebral</string>
+    <string name="disease_breast_cancer">Cáncer de mama</string>
+    <string name="disease_kidney_stones">Cálculos renales</string>
+    <string name="disease_liver_tumors">Tumores en el hígado</string>
+
+    <!-- Strings used for the Pain Levels or Conditions -->
+    <string name="condition_severe_pain">Dolor severo</string>
+    <string name="condition_mild_pain">Dolor leve</string>
+    <string name="condition_no_pain">Sin dolor</string>
+    <string name="book_an_appointment">Reservar una cita</string>
+    <string name="please_upload_your_prescription_in_settings_tab">Por favor sube tu receta en la pestaña de ajustes</string>
+    <string name="want_to_book_an_appointment">¿Quieres reservar una cita?</string>
+    <string name="book">Reservar</string>
+    <string name="doctor_s_name_email_or_phone">Nombre, correo o teléfono del doctor</string>
+    <string name="appointment_summary">Resumen de la cita</string>
+    <string name="successfully_booked_an_appointment">Cita reservada con éxito</string>
+    <string name="back_to_home">Volver al inicio</string>
+    <string name="please_fill_the_form_below">Por favor llena el formulario abajo</string>
+    <string name="select_time">Seleccionar hora</string>
+    <string name="select_date">Seleccionar fecha</string>
+    <string name="confirm_your_appointment">Confirma tu cita</string>
+    <string name="note_you_must_enter_the_correct_information_entering_wrong_information_might_lead_to_cancellation_of_your_future_appointments">Nota: Debes ingresar la información correcta. Ingresar información errónea puede llevar a la cancelación de tus futuras citas.</string>
+    <string name="mon_fri_09_00_21_00">Lun - Vie 09:00 : 21:00</string>
+    <string name="working_hours">Horario laboral</string>
+    <string name="your_appointment">Tu cita</string>
+    <string name="patient_queue">Cola de pacientes</string>
+    <string name="settings">Ajustes</string>
+    <string name="configure_changes">Configurar cambios</string>
+    <string name="blood_pressure">Presión arterial</string>
+    <string name="add_data">Agregar datos</string>
+    <string name="biological_reference_80_120">Referencia biológica: 80–120</string>
+    <string name="min_loading_max_loading">Mín: Cargando, Máx: Cargando</string>
+    <string name="sugar_fasting">Glucosa en ayunas</string>
+    <string name="biological_reference_70_100">Referencia biológica: 70–100</string>
+    <string name="sugar_pp">Glucosa postprandial</string>
+    <string name="cholesterol">Colesterol</string>
+    <string name="rate_user">Calificar usuario</string>
+    <string name="submit_rating">Enviar calificación</string>
+    <string name="dispute_a_rating">Impugnar una calificación</string>
+    <string name="report_any_unfair_or_inaccurate_ratings_you_have_received_we_will_review_your_report_and_take_appropriate_action">Reporta cualquier calificación injusta o inexacta que hayas recibido. Revisaremos tu reporte y tomaremos las acciones correspondientes.</string>
+    <string name="enter_your_title_here">Ingresa tu título aquí *</string>
+    <string name="reason_for_dispute">Motivo de la impugnación *</string>
+    <string name="submit_dispute">Enviar impugnación</string>
+    <string name="enter_your_comment_here_optional">Ingresa tu comentario aquí (opcional)</string>
+    <string name="create_or_edit_your_upi">Crear o editar tu UPI</string>
+    <string name="upi_manager">Administrador UPI</string>
+    <string name="add_prescription">Agregar receta</string>
+    <string name="select_prescription">Seleccionar receta</string>
+    <string name="upload_file">Subir archivo</string>
+    <string name="file_title">Título del archivo</string>
+    <string name="edit_profile">Editar perfil</string>
+    <string name="profile">Perfil</string>
+    <string name="optional">Opcional</string>
+    <string name="search">Buscar</string>
+    <string name="register">Registrarse</string>
+    <string name="create_a_new_account">Crear una nueva cuenta</string>
+    <string name="password_hint">***************</string>
+    <string name="phone_number_hint">+51 987654321</string>
+    <string name="email_hint">CliniXpert@gmail.com</string>
+    <string name="email">Correo electrónico</string>
+    <string name="name_hint">CliniXpert</string>
+    <string name="name">Nombre</string>
+    <string name="phone_number">Número de teléfono</string>
+    <string name="password">Contraseña</string>
+    <string name="next_step">Siguiente paso</string>
+    <string name="already_have_an_account">¿Ya tienes una cuenta?</string>
+    <string name="login_text">Iniciar sesión</string>
+    <string name="profile_details">Detalles del perfil</string>
+    <string name="address_hint">Av. Siempre Viva 742, Lima</string>
+    <string name="is_doctor_hint">No, no soy doctor</string>
+    <string name="are_you_a_doctor">¿Eres doctor?</string>
+    <string name="address">Dirección</string>
+    <string name="specialization_hint">Ej. Cardiólogo</string>
+    <string name="create_account">Crear cuenta</string>
+    <string name="your_database_was_created">Tu base de datos fue creada</string>
+    <string name="account_creation_failed">Error al crear cuenta</string>
+    <string name="database_creation_failed">Error al crear base de datos</string>
+    <string name="account_created_successfully">Cuenta creada con éxito</string>
+    <string name="please_select_your_profession">Por favor selecciona tu profesión</string>
+    <string name="please_select_your_specialization">Por favor selecciona tu especialización</string>
+    <string name="please_select_your_gender">Por favor selecciona tu género</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="enter_your_details_to_get_started">Ingresa tus datos para comenzar</string>
+    <string name="sign_in">Ingresar</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="sign_up">Regístrate</string>
+    <string name="don_t_have_an_account">¿No tienes una cuenta?</string>
+    <string name="logged_in">Sesión iniciada</string>
+    <string name="send_reset_mail">Enviar correo de restablecimiento</string>
+    <string name="enter_your_registered_email_address">Ingresa tu correo registrado</string>
+    <string name="upload_prescription">Subir receta</string>
+    <string name="about_us">Sobre nosotros</string>
+    <string name="feedback">Comentarios</string>
+    <string name="need_help">¿Necesitas ayuda?</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="update_profile">Actualizar perfil</string>
+    <string name="invalid_name">Nombre inválido</string>
+    <string name="invalid_age">Edad inválida</string>
+    <string name="invalid_phone_number">Número de teléfono inválido</string>
+    <string name="invalid_address">Dirección inválida</string>
+    <string name="customize_your_profile">Personaliza tu perfil</string>
+    <string name="profile_updated_successfully">¡Perfil actualizado con éxito!</string>
+    <string name="failed_to_update_profile">Error al actualizar perfil</string>
+    <string name="no_address_found">No se encontró dirección</string>
+    <string name="welcome_to_medify">Bienvenido a CliniXpert</string>
+    <string name="description">CliniXpert es una aplicación Android que no solo resuelve los problemas de los pacientes como usuarios, sino también de los doctores.\nLa app permite reservar una cita con los doctores registrados.\nLa cola de espera se ordena según la prioridad y no por ‘orden de llegada’, lo que da igualdad a todos los pacientes.\nLos usuarios pueden monitorear sus datos de salud que se muestran en un gráfico con sus últimos 5 registros.</string>
+    <string name="needHelpDescription">CliniXpert es una aplicación Android que no solo resuelve los problemas de los pacientes como usuarios, sino también de los doctores.\nReserva una cita fácilmente respondiendo algunas preguntas sobre tu problema de salud.\nNo necesitas llevar tus recetas anteriores, solo súbelas aquí y cuando reserves la cita, el doctor podrá verlas directamente.</string>
+    <string name="selected_date">Fecha seleccionada:</string>
+    <string name="my_patients">Mis pacientes</string>
+
+
+</resources>
